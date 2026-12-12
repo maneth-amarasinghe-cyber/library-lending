@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "title": "Madol Doova",
+    "author": "Martin Wickramasinghe",
+    "genre": "Fiction",
+    "year": 1947,
+    "copiesAvailable": 3,
+    "description": "A coming-of-age story of two boys growing up in a southern Sri Lankan village."
+  },
+  {
+    "id": 2,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "genre": "Technology",
+    "year": 2008,
+    "copiesAvailable": 2,
+    "description": "A handbook of practices for writing readable and maintainable software."
+  },
+  {
+    "id": 3,
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt and David Thomas",
+    "genre": "Technology",
+    "year": 1999,
+    "copiesAvailable": 0,
+    "description": "Practical advice on becoming a more effective and adaptable programmer."
+  },
+  {
+    "id": 4,
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "genre": "Science",
+    "year": 1988,
+    "copiesAvailable": 4,
+    "description": "An introduction to cosmology, black holes and the nature of time."
+  },
+  {
+    "id": 5,
+    "title": "Cosmos",
+    "author": "Carl Sagan",
+    "genre": "Science",
+    "year": 1980,
+    "copiesAvailable": 1,
+    "description": "A journey through the universe and humanity's place within it."
+  },
+  {
+    "id": 6,
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "genre": "History",
+    "year": 2011,
+    "copiesAvailable": 5,
+    "description": "A sweeping history of the human species from the Stone Age to today."
+  },
+  {
+    "id": 7,
+    "title": "The Diary of a Young Girl",
+    "author": "Anne Frank",
+    "genre": "History",
+    "year": 1947,
+    "copiesAvailable": 2,
+    "description": "The wartime diary of a young girl hiding in Amsterdam."
+  },
+  {
+    "id": 8,
+    "title": "1984",
+    "author": "George Orwell",
+    "genre": "Fiction",
+    "year": 1949,
+    "copiesAvailable": 0,
+    "description": "A dystopian novel about surveillance, control and the loss of truth."
+  },
+  {
+    "id": 9,
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "genre": "Fiction",
+    "year": 1960,
+    "copiesAvailable": 3,
+    "description": "A story of justice and prejudice in the American South, told through a child's eyes."
+  },
+  {
+    "id": 10,
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "genre": "Self-Help",
+    "year": 2018,
+    "copiesAvailable": 6,
+    "description": "A practical guide to building good habits and breaking bad ones."
+  },
+  {
+    "id": 11,
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "genre": "Self-Help",
+    "year": 2016,
+    "copiesAvailable": 2,
+    "description": "Rules for focused success in a distracted world."
+  },
+  {
+    "id": 12,
+    "title": "Eloquent JavaScript",
+    "author": "Marijn Haverbeke",
+    "genre": "Technology",
+    "year": 2018,
+    "copiesAvailable": 4,
+    "description": "A modern introduction to programming with JavaScript."
+  },
+  {
+    "id": 13,
+    "title": "Beddegama",
+    "author": "Leonard Woolf",
+    "genre": "Fiction",
+    "year": 1913,
+    "copiesAvailable": 2,
+    "description": "A novel set in colonial-era Ceylon, showing village life and the tensions between locals and the British."
+  },
+  {
+    "id": 14,
+    "title": "Vana Gatha Lamo",
+    "author": "Fr. Don Peter",
+    "genre": "Fiction",
+    "year": 1967,
+    "copiesAvailable": 3,
+    "description": "A children's adventure about three schoolboys who get lost in a great forest and struggle to find their way back."
+  },
+  {
+    "id": 15,
+    "title": "Senkottan",
+    "author": "Mahinda Prasad Masimbula",
+    "genre": "Fiction",
+    "year": 2012,
+    "copiesAvailable": 1,
+    "description": "An award-winning Sinhala novel about a family of the washer caste in a Ratnapura village and the social pressures they live under."
+  }
+]
